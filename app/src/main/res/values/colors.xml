@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="digit_button_color">#E0E0E0</color>
+    <color name="operator_button_color">#2196F3</color>
+    <color name="function_button_color">#FF9800</color>
+    <color name="special_button_color">#4CAF50</color>
+    <color name="clear_button_color">#F44336</color>
+    <color name="text_color_primary">#000000</color>
+    <color name="text_color_secondary">#FFFFFF</color>
+</resources>
